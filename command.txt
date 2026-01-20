@@ -1,0 +1,7 @@
+ 
+git init #use only once for a project to start in the beginning 
+git add . 
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/karimetic/b13-assignment1.git
+git push -u origin main
