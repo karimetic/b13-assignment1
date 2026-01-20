@@ -1,7 +1,12 @@
  
 git init #use only once for a project to start in the beginning 
-git add . 
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/karimetic/b13-assignment1.git
-git push -u origin main
+git add . #every time to add something
+git commit -m "first commit" #always add in the message in brief that what has been updated in this commit.
+git branch -M main #need to do this also once for the first time
+git remote add origin https://github.com/karimetic/b13-assignment1.git #this command also need to give for the first time to tell git where to send the file in github
+git push -u origin main #command to send/push the code in github by validating user id access to github, do it for once only.0
+
+#AFTER THIS EVERY OTHER TIME 
+git add .
+git commit - #write a message about the what change or added
+git push
